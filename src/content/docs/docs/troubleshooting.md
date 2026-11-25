@@ -177,7 +177,7 @@ The error says `connect EHOSTUNREACH`. If you click **Reconnect** on the **Serve
 
 To allow it:
 
-1. Open **System Settings → Privacy & Security → Local Network**.
+1. Open **System Settings → Privacy & Security → Local Network**. From version 0.3.3, the error's **Open Privacy & Security** button takes you there.
 2. Turn on HeadlessOS.
 3. Sign in again.
 
