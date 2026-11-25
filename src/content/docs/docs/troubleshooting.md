@@ -181,7 +181,15 @@ To allow it:
 2. Turn on HeadlessOS.
 3. Sign in again.
 
-The hint says "may" because a device that's switched off gives the same error, so check that it's on too. If HeadlessOS isn't in the list, or turning it on doesn't help, [report it](#report-a-bug). Running [from source](/docs/installation#run-from-source) in Terminal avoids the permission, since tools run from Terminal are exempt.
+**If HeadlessOS is on and it still fails:** macOS tracks this permission by the app's signature. HeadlessOS isn't signed by Apple yet, so each version can count as a new app, and the switch you see may belong to an older one. On macOS 27.2 or later:
+
+1. Quit HeadlessOS.
+2. In **System Settings → Privacy & Security → Local Network**, select each HeadlessOS entry and click **−** below the list.
+3. Open HeadlessOS and connect again. When macOS asks to let HeadlessOS find devices on your local network, click **Allow**.
+
+If macOS doesn't ask, or you're on an earlier version, turn the HeadlessOS switch off and on again, then connect without quitting the app.
+
+The hint says "may" because a device that's switched off gives the same error, so check that it's on too. If HeadlessOS isn't in the list, or none of this helps, [report it](#report-a-bug). Running [from source](/docs/installation#run-from-source) in Terminal avoids the permission, since tools run from Terminal are exempt.
 
 ### Saved logins are locked
 
