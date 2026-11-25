@@ -76,7 +76,7 @@ This dialog, titled "HeadlessOS — Failed to Load", means the app's own files a
 
 ## The app won't open the first time
 
-The builds are unsigned, so Windows and macOS stop them on first launch.
+The builds aren't signed by Microsoft or Apple, so Windows and macOS stop a downloaded copy on first launch. Installing with the [one command](/docs/installation#install-with-one-command) avoids this.
 
 ### Windows: "Windows protected your PC"
 
