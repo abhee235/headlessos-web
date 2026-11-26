@@ -76,7 +76,7 @@ This dialog, titled "HeadlessOS — Failed to Load", means the app's own files a
 
 ## The app won't open the first time
 
-The builds are unsigned, so Windows and macOS stop them on first launch.
+The builds aren't signed by Microsoft or Apple, so Windows and macOS stop a downloaded copy on first launch. Installing with the [one command](/docs/installation#install-with-one-command) avoids this.
 
 ### Windows: "Windows protected your PC"
 
@@ -96,7 +96,7 @@ xattr -cr /Applications/HeadlessOS.app
 
 ### Linux: the AppImage won't start
 
-Make it executable with `chmod +x HeadlessOS-0.3.2.AppImage`, then run it. On Debian or Ubuntu, you can install the `.deb` instead.
+Make it executable with `chmod +x HeadlessOS-0.3.3.AppImage`, then run it. On Debian or Ubuntu, you can install the `.deb` instead.
 
 ## A server won't connect
 
@@ -177,11 +177,19 @@ The error says `connect EHOSTUNREACH`. If you click **Reconnect** on the **Serve
 
 To allow it:
 
-1. Open **System Settings → Privacy & Security → Local Network**.
+1. Open **System Settings → Privacy & Security → Local Network**. The error's **Open Privacy & Security** button opens Privacy & Security, and Local Network is in its list.
 2. Turn on HeadlessOS.
 3. Sign in again.
 
-The hint says "may" because a device that's switched off gives the same error, so check that it's on too. If HeadlessOS isn't in the list, or turning it on doesn't help, [report it](#report-a-bug). Running [from source](/docs/installation#run-from-source) in Terminal avoids the permission, since tools run from Terminal are exempt.
+**If HeadlessOS is on and it still fails:** first check that you have version 0.3.3 or later. Earlier versions shared their program ID with other apps built on Electron, so the switch may not have applied to HeadlessOS. macOS tracks this permission by the app's signature. HeadlessOS isn't signed by Apple yet, so each version can count as a new app, and the switch you see may belong to an older one. On macOS 27.2 or later:
+
+1. Quit HeadlessOS.
+2. In **System Settings → Privacy & Security → Local Network**, select each HeadlessOS entry and click **−** below the list.
+3. Open HeadlessOS and connect again. When macOS asks to let HeadlessOS find devices on your local network, click **Allow**.
+
+If macOS doesn't ask, or you're on an earlier version, turn the HeadlessOS switch off and on again, then connect without quitting the app.
+
+The hint says "may" because a device that's switched off gives the same error, so check that it's on too. If HeadlessOS isn't in the list, or none of this helps, [report it](#report-a-bug). Running [from source](/docs/installation#run-from-source) in Terminal avoids the permission, since tools run from Terminal are exempt.
 
 ### Saved logins are locked
 
