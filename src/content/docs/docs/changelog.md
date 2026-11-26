@@ -9,6 +9,31 @@ tableOfContents:
 
 Every HeadlessOS release, newest first. [Download the latest version](/download), or see all the files on [GitHub Releases](https://github.com/abhee235/headlessos/releases).
 
+## 0.3.3 — 2026-11-26
+
+### Added
+- **Install with one command.** `curl -fsSL https://raw.githubusercontent.com/abhee235/headlessos/main/install.sh | sh`
+  on a Mac, or `irm https://raw.githubusercontent.com/abhee235/headlessos/main/install.ps1 | iex` in
+  PowerShell on Windows. It checks the download against the release's SHA-256 sums, installs for your
+  account with no administrator rights, and skips the first-launch warnings. Run it again to update
+ .
+- Each release has a `SHA256SUMS` file, and GitHub attests that the release workflow built its files
+ .
+- **On a Mac, the app says the Local Network question is coming.** The first time in each version that
+  you sign in to a server on your local network, it explains that macOS will ask, and to click Allow
+ .
+- If macOS keeps HeadlessOS off your local network, the sign-in card and the Server disconnected panel
+  have an **Open Privacy & Security** button.
+
+### Fixed
+- **On a Mac, HeadlessOS has an identity of its own.** Its programs were Electron's own, shared with
+  every app built on the same version, and the app had no signature of its own. macOS tracks Local
+  Network permission by both, so a device on your network could stay out of reach with the switch on.
+  The app now has its own UUIDs and is signed ad hoc under its own name, which should also stop macOS
+  calling a downloaded copy "damaged" (M17.2, issue #9).
+- When a connection failed at once, the card named the server as this computer's own address
+  (`- Local (…)`). It now shows the server only where the error names it.
+
 ## 0.3.2 — 2026-11-08
 
 0.3.1 wasn't published, so its changes are here too.

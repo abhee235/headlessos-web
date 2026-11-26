@@ -30,20 +30,20 @@ To read a script before you run it: [install.sh](https://github.com/abhee235/hea
 - **On Windows,** it runs the release's installer without questions, for your account only.
 - **Quit HeadlessOS first** if it's open. The script stops rather than replace a running copy.
 
-Run the same command again to update. On Linux, [download the AppImage or the `.deb`](#download-the-desktop-app).
+Run the same command again to update. If you already have the latest version, it says so and stops. On Linux, [download the AppImage or the `.deb`](#download-the-desktop-app).
 
 ## Download the desktop app
 
-Get the latest version from the [download page](/download). These are the files for version 0.3.2:
+Get the latest version from the [download page](/download). These are the files for version 0.3.3:
 
 | System | File | Notes |
 | --- | --- | --- |
-| Windows | `HeadlessOS.Setup.0.3.2.exe` | Installer |
-| Windows | `HeadlessOS.0.3.2.exe` | Portable, no install needed |
-| macOS | `HeadlessOS-0.3.2-universal.dmg` | Apple silicon and Intel |
-| macOS | `HeadlessOS-0.3.2-universal-mac.zip` | Apple silicon and Intel |
-| Linux | `HeadlessOS-0.3.2.AppImage` | Most distributions |
-| Linux | `headlessos-desktop_0.3.2_amd64.deb` | Debian and Ubuntu |
+| Windows | `HeadlessOS.Setup.0.3.3.exe` | Installer |
+| Windows | `HeadlessOS.0.3.3.exe` | Portable, no install needed |
+| macOS | `HeadlessOS-0.3.3-universal.dmg` | Apple silicon and Intel |
+| macOS | `HeadlessOS-0.3.3-universal-mac.zip` | Apple silicon and Intel |
+| Linux | `HeadlessOS-0.3.3.AppImage` | Most distributions |
+| Linux | `headlessos-desktop_0.3.3_amd64.deb` | Debian and Ubuntu |
 
 You need 64-bit Windows 10 or 11, macOS 11 or later, or a 64-bit Linux desktop.
 
@@ -66,7 +66,7 @@ If macOS says the app is damaged, run this in Terminal and open it again:
 xattr -cr /Applications/HeadlessOS.app
 ```
 
-HeadlessOS keeps the key to your saved logins in the macOS Keychain, so other apps can't read it. When macOS asks, enter your Mac password and click **Always Allow**. The app isn't signed by Apple yet, so this can happen once after each update. If any other app asks for "HeadlessOS Safe Storage", click **Deny**.
+HeadlessOS keeps the key to your saved logins in the macOS Keychain, so other apps can't read it. When macOS asks, enter your Mac password and click **Always Allow**. The app isn't signed by Apple yet, so this can happen again after each update or reinstall. If any other app asks for "HeadlessOS Safe Storage", click **Deny**.
 
 To reach a device on your local network, such as a Raspberry Pi, click **Allow** when macOS asks to let HeadlessOS find devices on your local network. macOS can ask again after an update. See [local network access](/docs/troubleshooting#local-network-access-on-macos) if it still can't connect.
 
@@ -75,14 +75,14 @@ To reach a device on your local network, such as a Raspberry Pi, click **Allow**
 Make the AppImage executable and run it:
 
 ```bash
-chmod +x HeadlessOS-0.3.2.AppImage
-./HeadlessOS-0.3.2.AppImage
+chmod +x HeadlessOS-0.3.3.AppImage
+./HeadlessOS-0.3.3.AppImage
 ```
 
 Or install the `.deb` with your package manager:
 
 ```bash
-sudo apt install ./headlessos-desktop_0.3.2_amd64.deb
+sudo apt install ./headlessos-desktop_0.3.3_amd64.deb
 ```
 
 ## Run from source

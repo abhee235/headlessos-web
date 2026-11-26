@@ -96,7 +96,7 @@ xattr -cr /Applications/HeadlessOS.app
 
 ### Linux: the AppImage won't start
 
-Make it executable with `chmod +x HeadlessOS-0.3.2.AppImage`, then run it. On Debian or Ubuntu, you can install the `.deb` instead.
+Make it executable with `chmod +x HeadlessOS-0.3.3.AppImage`, then run it. On Debian or Ubuntu, you can install the `.deb` instead.
 
 ## A server won't connect
 
@@ -177,11 +177,11 @@ The error says `connect EHOSTUNREACH`. If you click **Reconnect** on the **Serve
 
 To allow it:
 
-1. Open **System Settings → Privacy & Security → Local Network**. From version 0.3.3, the error's **Open Privacy & Security** button takes you there.
+1. Open **System Settings → Privacy & Security → Local Network**. The error's **Open Privacy & Security** button opens Privacy & Security, and Local Network is in its list.
 2. Turn on HeadlessOS.
 3. Sign in again.
 
-**If HeadlessOS is on and it still fails:** macOS tracks this permission by the app's signature. HeadlessOS isn't signed by Apple yet, so each version can count as a new app, and the switch you see may belong to an older one. On macOS 27.2 or later:
+**If HeadlessOS is on and it still fails:** first check that you have version 0.3.3 or later. Earlier versions shared their program ID with other apps built on Electron, so the switch may not have applied to HeadlessOS. macOS tracks this permission by the app's signature. HeadlessOS isn't signed by Apple yet, so each version can count as a new app, and the switch you see may belong to an older one. On macOS 27.2 or later:
 
 1. Quit HeadlessOS.
 2. In **System Settings → Privacy & Security → Local Network**, select each HeadlessOS entry and click **−** below the list.
