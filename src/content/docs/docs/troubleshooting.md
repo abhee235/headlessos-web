@@ -96,7 +96,7 @@ xattr -cr /Applications/HeadlessOS.app
 
 ### Linux: the AppImage won't start
 
-Make it executable with `chmod +x HeadlessOS-0.3.3.AppImage`, then run it. On Debian or Ubuntu, you can install the `.deb` instead.
+Make it executable with `chmod +x HeadlessOS-0.3.4.AppImage`, then run it. On Debian or Ubuntu, you can install the `.deb` instead.
 
 ## A server won't connect
 
@@ -209,6 +209,10 @@ If `servers.json` can't be read, the app starts with an empty list and says so. 
 ### "Server disconnected"
 
 Apps show this when the SSH connection has gone, for example after a server restart or a network drop. Click **Reconnect**, which shows the real error if it fails. It needs saved credentials, so if you typed your password at sign-in, click **Back to login** instead.
+
+### The Terminal shows "[Connection error]"
+
+In the desktop app before version 0.3.4, the Terminal couldn't connect and showed `[Connection error]`, even with the server connected. Docker's install output, the Observatory's live view and the agents failed the same way. [Update](/docs/installation#update-headlessos) to 0.3.4 or later. The browser version wasn't affected.
 
 ## An app says something is missing
 

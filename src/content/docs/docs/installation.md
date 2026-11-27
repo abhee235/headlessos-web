@@ -34,16 +34,16 @@ Run the same command again to update. If you already have the latest version, it
 
 ## Download the desktop app
 
-Get the latest version from the [download page](/download). These are the files for version 0.3.3:
+Get the latest version from the [download page](/download). These are the files for version 0.3.4:
 
 | System | File | Notes |
 | --- | --- | --- |
-| Windows | `HeadlessOS.Setup.0.3.3.exe` | Installer |
-| Windows | `HeadlessOS.0.3.3.exe` | Portable, no install needed |
-| macOS | `HeadlessOS-0.3.3-universal.dmg` | Apple silicon and Intel |
-| macOS | `HeadlessOS-0.3.3-universal-mac.zip` | Apple silicon and Intel |
-| Linux | `HeadlessOS-0.3.3.AppImage` | Most distributions |
-| Linux | `headlessos-desktop_0.3.3_amd64.deb` | Debian and Ubuntu |
+| Windows | `HeadlessOS.Setup.0.3.4.exe` | Installer |
+| Windows | `HeadlessOS.0.3.4.exe` | Portable, no install needed |
+| macOS | `HeadlessOS-0.3.4-universal.dmg` | Apple silicon and Intel |
+| macOS | `HeadlessOS-0.3.4-universal-mac.zip` | Apple silicon and Intel |
+| Linux | `HeadlessOS-0.3.4.AppImage` | Most distributions |
+| Linux | `headlessos-desktop_0.3.4_amd64.deb` | Debian and Ubuntu |
 
 You need 64-bit Windows 10 or 11, macOS 11 or later, or a 64-bit Linux desktop.
 
@@ -75,14 +75,14 @@ To reach a device on your local network, such as a Raspberry Pi, click **Allow**
 Make the AppImage executable and run it:
 
 ```bash
-chmod +x HeadlessOS-0.3.3.AppImage
-./HeadlessOS-0.3.3.AppImage
+chmod +x HeadlessOS-0.3.4.AppImage
+./HeadlessOS-0.3.4.AppImage
 ```
 
 Or install the `.deb` with your package manager:
 
 ```bash
-sudo apt install ./headlessos-desktop_0.3.3_amd64.deb
+sudo apt install ./headlessos-desktop_0.3.4_amd64.deb
 ```
 
 ## Run from source
