@@ -9,6 +9,24 @@ tableOfContents:
 
 Every HeadlessOS release, newest first. [Download the latest version](/download), or see all the files on [GitHub Releases](https://github.com/abhee235/headlessos/releases).
 
+## 0.3.4 — 2026-11-27
+
+### Changed
+- **Running the install command again doesn't reinstall the version you have.** It says the latest
+  release is already installed and stops. A reinstall makes macOS ask for your Keychain password again,
+  even of the same version. `HEADLESSOS_REINSTALL=1` installs it anyway.
+- The Keychain note, the README, the release notes and `SECURITY.md` say macOS can ask again after a
+  reinstall, not only after an update.
+
+### Fixed
+- **The Windows install command opens HeadlessOS from any PowerShell.** Run from one that VS Code
+  started, such as a task or an AI assistant in VS Code, it installed the app, but the app quit at once
+  without a window.
+- **The desktop app's Terminal connects.** Since 0.2.0 it showed `[Connection error]`. Everything
+  else in the desktop app that streams couldn't connect either: Docker's install output, the
+  Observatory's live view, the UI Agent, the AI Agent and Dynamic UI. The backend refused the address
+  the app's page reports for itself. The browser version wasn't affected.
+
 ## 0.3.3 — 2026-11-26
 
 ### Added
